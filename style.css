@@ -1,0 +1,86 @@
+body {
+  font-family: Arial;
+  background: #e6f7ff;
+  margin: 0;
+  text-align: center;
+}
+
+header {
+  background: #4da6ff;
+  color: white;
+  padding: 15px;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.main-card {
+  background: white;
+  width: 350px;
+  margin: 40px auto 20px;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+input {
+  width: 80%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+button {
+  background: #00b4d8;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0096c7;
+}
+
+#status {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.tips {
+  width: 350px;
+  margin: 10px auto 80px;
+  background: #f0f9ff;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: left;
+}
+
+#historyList div {
+  background: white;
+  margin: 10px;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.nav {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background: #0077b6;
+  display: flex;
+  justify-content: space-around;
+  padding: 10px 0;
+}
+
+.nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.nav a small {
+  display: block;
+  font-size: 12px;
+}
